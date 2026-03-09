@@ -52,3 +52,4 @@ De acuerdo con el modelo de **Regresión Logística** (nuestro modelo con mejor 
 3. **Optimización de Pagos:** Promover el uso de cargos automáticos para reducir la fricción.
 
 ---
+
